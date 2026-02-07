@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satyam Kumar Suman - 3D Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <div class="loading-text">Loading Portfolio...</div>
+        <div class="loading-progress">
+            <div class="loading-bar"></div>
+        </div>
+    </div>
+
+    <!-- Cinematic Intro -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="intro-title">Welcome</h1>
+            <p class="intro-subtitle">Satyam Kumar Suman</p>
+            <p class="intro-tagline">Software Developer | Full Stack Java | React.js</p>
+            <button id="start-journey" class="start-btn">Begin Journey</button>
+        </div>
+    </div>
+
+    <!-- Scroll Hint -->
+    <div id="scroll-hint">
+        <div class="scroll-icon">
+            <div class="scroll-wheel"></div>
+        </div>
+        <p>Scroll to explore</p>
+    </div>
+
+    <!-- Zone Indicator -->
+    <div id="zone-indicator">
+        <div class="zone-name">Introduction</div>
+    </div>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar">
+        <div class="progress-dots">
+            <div class="dot active" data-zone="0"></div>
+            <div class="dot" data-zone="1"></div>
+            <div class="dot" data-zone="2"></div>
+            <div class="dot" data-zone="3"></div>
+            <div class="dot" data-zone="4"></div>
+            <div class="dot" data-zone="5"></div>
+            <div class="dot" data-zone="6"></div>
+        </div>
+        <div class="progress-line">
+            <div class="progress-fill"></div>
+        </div>
+    </div>
+
+    <!-- Content Panels -->
+    <div id="content-panels"></div>
+
+    <!-- 3D Canvas -->
+    <canvas id="canvas3d"></canvas>
+
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.158.0/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.158.0/examples/jsm/"
+        }
+    }
+    </script>
+
+    <!-- Main Script -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>

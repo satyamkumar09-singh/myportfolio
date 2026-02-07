@@ -1,0 +1,133 @@
+{
+  "personal": {
+    "name": "Satyam Kumar Suman",
+    "title": "Software Developer | Full Stack Java | React.js",
+    "avatar": "👨‍💻",
+    "bio": [
+      "Passionate software developer specializing in Full Stack Java development with expertise in modern web technologies.",
+      "Currently pursuing B.Tech in Computer Science & Engineering at Technocrats Institute of Technology, Bhopal.",
+      "Completed Full Stack Java Internship at Cybrom Technology Pvt. Ltd. in Fintech Domain.",
+      "Experienced in building dynamic web applications with React.js, Tailwind CSS, and backend technologies."
+    ],
+    "stats": [
+      { "label": "Projects Completed", "value": "2+" },
+      { "label": "Certifications", "value": "6" },
+      { "label": "Tech Skills", "value": "10+" },
+      { "label": "Languages Known", "value": "2" }
+    ]
+  },
+  "experience": [
+    {
+      "title": "Full Stack Java Intern",
+      "company": "Cybrom Technology Pvt. Ltd (Official)",
+      "period": "August 2025 - Present (2 Months)",
+      "description": "Working on fintech domain projects, developing full-stack applications using Java, JSP, and modern web technologies. Gaining hands-on experience in real-world software development practices."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Travel Booking Application",
+      "description": "A dynamic tour and travel booking platform for outdoor experiences and offbeat travel destinations across India. Features responsive UI, vehicle options across all segments, and seamless booking flow.",
+      "emoji": "✈️",
+      "tags": ["HTML5", "CSS3", "JavaScript", "Responsive Design", "UI/UX"],
+      "gradient": "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+    },
+    {
+      "name": "Movies Ticket Booking System",
+      "description": "Comprehensive online movie ticket booking system with seat selection, secure payment processing, and instant confirmation. Built with Java, JSP backend and JDBC for database management.",
+      "emoji": "🎬",
+      "tags": ["Java", "JSP", "JDBC", "SQL", "Backend Development"],
+      "gradient": "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Programming Languages",
+      "items": [
+        { "name": "Java", "level": 85 },
+        { "name": "JavaScript", "level": 80 },
+        { "name": "HTML5", "level": 90 },
+        { "name": "CSS3", "level": 85 }
+      ]
+    },
+    {
+      "category": "Frameworks & Libraries",
+      "items": [
+        { "name": "React.js", "level": 80 },
+        { "name": "Tailwind CSS", "level": 85 }
+      ]
+    },
+    {
+      "category": "Database & Tools",
+      "items": [
+        { "name": "SQL", "level": 75 },
+        { "name": "Git", "level": 80 },
+        { "name": "Figma", "level": 70 }
+      ]
+    },
+    {
+      "category": "Core Concepts",
+      "items": [
+        { "name": "OOP", "level": 85 },
+        { "name": "DSA", "level": 75 }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science & Engineering",
+      "institution": "Technocrats Institute of Technology",
+      "period": "2022 - 2026",
+      "description": "Currently pursuing Bachelor of Technology at Rajiv Gandhi Prodyogiki Vishwavidyalaya, Bhopal, MP. Focusing on software development, algorithms, and modern web technologies.",
+      "icon": "🎓"
+    },
+    {
+      "degree": "Intermediate (CBSE)",
+      "institution": "B.L Indo Anglian Public School",
+      "period": "Completed",
+      "description": "Completed intermediate education from CBSE board in Aurangabad, Bihar.",
+      "icon": "📚"
+    },
+    {
+      "degree": "Matriculation (ICSE)",
+      "institution": "Bishop Hartmann Academy",
+      "period": "Completed",
+      "description": "Completed matriculation from ICSE board in Ranchi, Jharkhand.",
+      "icon": "📖"
+    }
+  ],
+  "certifications": [
+    "Database Management System - Infosys",
+    "AWS Cloud Practitioner - AWS Academy",
+    "Microsoft Azure Fundamentals - Microsoft",
+    "Data Fundamentals - IBM",
+    "Technology Job Simulation - Deloitte",
+    "AI Foundation Associate - Oracle"
+  ],
+  "contact": {
+    "greeting": "Let's Connect!",
+    "message": "I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.",
+    "links": [
+      {
+        "icon": "📧",
+        "text": "satyamkumar2559@gmail.com",
+        "url": "mailto:satyamkumar2559@gmail.com"
+      },
+      {
+        "icon": "💼",
+        "text": "LinkedIn Profile",
+        "url": "https://www.linkedin.com/in/satyamkumar-suman-a64999260"
+      },
+      {
+        "icon": "💻",
+        "text": "GitHub Profile",
+        "url": "https://github.com/satyam"
+      },
+      {
+        "icon": "📱",
+        "text": "+91 8210853241",
+        "url": "tel:+918210853241"
+      }
+    ]
+  }
+}
